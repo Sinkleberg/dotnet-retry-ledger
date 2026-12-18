@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light">
+  <title>.NET retry ledger</title>
+  <link rel="stylesheet" href="report.css">
+  <script src="evidence/result.js" defer></script>
+  <script src="report.js" defer></script>
+</head>
+<body>
+  <header class="mast">
+    <div class="wrap bar">
+      <span class="brand"><span class="mark" aria-hidden="true">↻</span> Receipt ingestion</span>
+      <span class="badge">Fictional ledger data</span>
+    </div>
+  </header>
+  <main class="wrap">
+    <header class="hero">
+      <div><p id="runtime" class="eyebrow"></p><h1>.NET retry ledger</h1>
+        <p>HTTP retries, transactional recovery, and byte-for-byte verification of accepted receipts.</p></div>
+      <span id="status" class="status">Reading evidence</span>
+    </header>
+    <p id="error" role="alert" hidden></p>
+    <section id="metrics" class="metrics" aria-label="Independently verified database totals"></section>
+
+    <div class="layout">
+      <section class="panel" aria-labelledby="recovery-title">
+        <div class="panel-head"><div><h2 id="recovery-title">Receipt recovery</h2><p>Observed HTTP and PostgreSQL outcomes</p></div>
+          <span class="chip" id="count"></span></div>
+        <div id="recovery" class="controls"></div>
+      </section>
+
+      <section class="panel" aria-labelledby="byte-title">
+        <div class="panel-head"><div><h2 id="byte-title">Stored bytes</h2><p>Compared to each original file through a separate database session</p></div></div>
+        <div class="table-wrap">
+          <table>
+            <thead><tr><th scope="col">Accepted receipt</th><th scope="col">Encoding details</th><th scope="col" class="number">Bytes</th></tr></thead>
+            <tbody id="bytes"></tbody>
+          </table>
+        </div>
+        <div id="negatives" class="negative"></div>
+      </section>
+    </div>
+    <footer><span id="repro"></span><a href="evidence/result.json">Inspect measured evidence</a></footer>
+  </main>
+</body>
+</html>

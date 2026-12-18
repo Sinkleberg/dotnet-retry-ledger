@@ -1,0 +1,4 @@
+fixtures/*.tsv -text
+*.cs text eol=lf
+*.sql text eol=lf
+run_demo.py text eol=lf

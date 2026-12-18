@@ -1,0 +1,22 @@
+{
+  "browser": "Chromium 160.0.8195.19",
+  "mode": "file:// offline --disable-gpu",
+  "dimensions": [
+    2880,
+    1800
+  ],
+  "checks": [
+    "verified fixture receipt",
+    "database-derived KPIs",
+    "recorded integration request count",
+    "real HTTP outcomes rendered",
+    "actual acknowledged database lock",
+    "all original byte representations listed",
+    "desktop fits viewport",
+    "mobile fits viewport",
+    "mobile table retains all accepted receipts",
+    "no external browser requests",
+    "no JavaScript errors",
+    "high-resolution evidence"
+  ]
+}
