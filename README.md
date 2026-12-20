@@ -1,5 +1,7 @@
 # .NET retry ledger
 
+![A lost HTTP reply and successful retry connect to the same committed receipt with zero extra writes.](evidence/cover.png)
+
 [Open the offline report](report.html) · [View the 2880×1800 screenshot](evidence/retry-evidence.png) · [Inspect the measured run](evidence/result.json)
 
 This fictional ingestion service runs on ASP.NET Core 8 using Npgsql and PostgreSQL 17. An accepted upload stores its original TSV bytes, invoice lines in integer USD cents, and one outbox event in the same transaction. The integration run used actual loopback HTTP and a separate PostgreSQL observer.
